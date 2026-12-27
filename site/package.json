@@ -1,0 +1,1 @@
+{"name":"aangan","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"devDependencies":{"axe-core":"^4.14.1","vite":"^8.4.6"},"dependencies":{"@fontsource-variable/anek-latin":"^6.0.0","@fontsource/tiro-devanagari-sanskrit":"^6.0.0"}}

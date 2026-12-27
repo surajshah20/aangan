@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Aangan: a home with its own courtyard, twenty floors up</title>
+<meta name="claude:search" content="Aangan, a concept by Rash Studio. A tower of forty homes to buy or rent above Phewa Lake in Pokhara, where every home keeps its own open courtyard and one tree. Turn round the tower by day, dusk and night, open any floor, walk through the show home and plan a visit.">
+<meta name="description" content="Forty homes to buy or rent above Phewa Lake, each with its own courtyard and one tree. A concept by Rash Studio."><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1d2a20"><link rel="icon" href="./icon.svg"></head>
+<body><a class="skip" href="#homes" id="skip">Skip to the list of homes</a>
+<div id="app" data-view="tower">
+<section id="stage" aria-label="Picture"><canvas id="gl" role="img" aria-label="The Aangan tower"></canvas>
+<div id="open" hidden><div id="sheet"><img id="fday" alt=""><img id="fdusk" alt=""><svg id="fover" viewBox="0 0 1600 1000" aria-hidden="true"></svg></div></div>
+<svg id="over" aria-hidden="true"></svg><div id="spots"></div><div id="tag" hidden></div></section>
+<header><a href="#" class="logo"><span lang="ne">आँगन</span><b>Aangan</b><span class="vh"> back to the tower</span></a><button id="back" hidden></button>
+<div class="right"><div id="filter" role="radiogroup" aria-label="Show homes"></div><button id="book" class="go">Book a visit</button></div></header>
+<main><div id="intro"><h1>Forty homes. Each keeps its courtyard.</h1><p>Every home in this tower above Phewa Lake has an open courtyard with one tree, and takes that tree’s name. Buy one or rent one.</p></div>
+<nav id="rail" aria-label="Homes by floor"></nav><aside id="card" aria-label="Home" hidden></aside><div id="walk" hidden></div></main>
+<footer><div id="step"></div><div id="time"><input id="hour" type="range" min="0" max="200" value="0" step="1" aria-label="Time of day" aria-valuetext="Day"><div class="names" aria-hidden="true"><button tabindex="-1" data-t="0">Day</button><button tabindex="-1" data-t="100">Dusk</button><button tabindex="-1" data-t="200">Night</button></div></div><p id="hint" role="status"></p></footer>
+<section id="homes" aria-label="All forty homes" hidden></section><button id="about" class="quiet">About<span class="w"> this concept</span></button>
+</div><dialog id="dlg" aria-labelledby="dt"></dialog><p id="say" class="vh" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script></body></html>
