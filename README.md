@@ -2,6 +2,8 @@
 
 Concept site by RASH Studio: a tower of forty homes above Phewa Lake, each with its own courtyard, to buy or rent.
 
+Live demo: https://aangan-two-iota.vercel.app
+
 Run it: in `site/`, `npm install`, then `npm run dev` to work on it or `npm run build` for the `dist/` folder.
 
 - `site/src/`: the website. `homes.js` holds the forty homes, prices and the buy or rent sums. `ring.js` turns the tower, `pano.js` draws the rooms, `main.js` holds the steps and words.
